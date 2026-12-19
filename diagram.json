@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "author": "Teja vasavi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 10.2,
+      "left": -115.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -109.2,
+      "left": 42.2,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-pir-motion-sensor",
+      "id": "pir1",
+      "top": -53.6,
+      "left": 213.42,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr1",
+      "top": 41.6,
+      "left": 298.4,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "led1:C",
+      "uno:GND.1",
+      "green",
+      [
+        "v0",
+        "h-57.2"
+      ]
+    ],
+    [
+      "uno:6",
+      "led1:A",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "uno:4",
+      "pir1:OUT",
+      "green",
+      [
+        "v-38.4",
+        "h80.7",
+        "v86.4",
+        "h76.8"
+      ]
+    ],
+    [
+      "pir1:VCC",
+      "uno:5V",
+      "red",
+      [
+        "v201.6",
+        "h-201.6"
+      ]
+    ],
+    [
+      "uno:GND.2",
+      "pir1:GND",
+      "black",
+      [
+        "v19.1",
+        "h215.1"
+      ]
+    ],
+    [
+      "uno:GND.3",
+      "ldr1:GND",
+      "black",
+      [
+        "v95.9",
+        "h426.4",
+        "v-230.4"
+      ]
+    ],
+    [
+      "uno:A0",
+      "ldr1:AO",
+      "green",
+      [
+        "v67.1",
+        "h387.8",
+        "v-9.6"
+      ]
+    ],
+    [
+      "ldr1:VCC",
+      "uno:5V",
+      "red",
+      [
+        "h28.8",
+        "v220.8",
+        "h-451.2"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

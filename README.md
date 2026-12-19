@@ -72,3 +72,9 @@ The project demonstrates a simple energy-efficient smart lighting solution using
 
 **Internship:** CodeAlpha Robotics & Automation  
 **Task:** Smart Home Automatic Lighting System
+
+## Live Simulation
+
+The project can be viewed and tested using the Wokwi online simulator.
+
+**[▶ Run Smart Home Automatic Lighting System on Wokwi](https://wokwi.com/projects/483852991102983169)**
